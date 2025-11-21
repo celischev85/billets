@@ -1,0 +1,8 @@
+### IntelliJ IDEA ###
+.idea
+.run
+out
+Main..iml
+/.xml
+out 
+/.idea/
