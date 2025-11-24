@@ -1,7 +1,7 @@
 public class Main {
     public static void main(String[] args) {
-        int bilet = 15700;
-        int miles = bilet / 20;
+        int price = 15700;
+        int miles = price / 20;
 
 
         System.out.println("Итоговый бонус:"+ miles);
